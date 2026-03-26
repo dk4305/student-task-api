@@ -135,5 +135,5 @@ pytest tests/
 ## 👨‍💻 Author
 
 **Your Name**  
-TE IT Engineering Student  
+Dhyey Kaneria  
 [GitHub](https://github.com/YOUR_USERNAME) • [LinkedIn](https://linkedin.com/in/YOUR_USERNAME)
